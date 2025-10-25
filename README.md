@@ -1,5 +1,8 @@
 # Flight Simulator
 Simple flight simulator for a Cessna-152 with multiple adjustable camera modes, animated control surfaces (ailerons, elevators and rudder) and a trailing banner to display a message.  
+
+https://camelcasesensitive.github.io/Flight-Simulator/
+
 ## Controls
 **Camera Controls:** 
 
